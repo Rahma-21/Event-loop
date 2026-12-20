@@ -13,3 +13,6 @@
 // timer
 
 // your code
+setTimeout(()=> console.log("timer"));
+Promise.resolve().then(() => console.log("promise"));
+console.log("sync");

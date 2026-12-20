@@ -12,8 +12,9 @@
 
 function heavyWork() {
   const start = Date.now();
-  while (Date.now() - start < 300) {}
-  console.log("Heavy work done");
+  setTimeout(()=>{while (Date.now() - start < 300) {}
+  console.log("Heavy work done");} 
+  ,500)
 }
 
 console.log("Start");

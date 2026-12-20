@@ -18,3 +18,24 @@ function onProgress(count) {
 }
 
 // your code
+function countInChunks(total, size, onProgress, done,count=0){
+  // let count =0;
+  setTimeout(()=> {
+    for (let i = 0; i < size && count < total; i++) {
+        count++;}
+           onProgress(count) 
+           if(count<total){
+            countInChunks(total, size, onProgress, done,count)
+           }
+           else{
+            done();
+           }
+       
+
+}
+  
+)
+}
+
+countInChunks(10, 4, onProgress, ()=> console.log("Finished"));
+console.log("Started");
